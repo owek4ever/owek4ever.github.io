@@ -42,7 +42,7 @@ export default function About() {
               <div className="flex flex-col">
                 <Fade>
                   <h4 className="text-lg md:text-xl font-bold text-text-primary mb-4 flex items-center border-b border-text-secondary/20 pb-4">Who Am I</h4>
-                  <p className="text-base text-text-secondary leading-relaxed font-medium">Software engineering student (ESPIN, graduating June 2026) with hands-on experience independently designing and shipping production-grade systems. Skilled in full-stack development, from RESTful API design and ERP customization to cross-platform mobile development, distributed scraping systems, and AI-driven analytics pipelines.</p>
+                  <p className="text-base text-text-secondary leading-relaxed font-medium">Computer engineering student (engineering cycle, Cybersecurity major) at IIT Sfax, with a Bachelor&apos;s in Software Engineering from ESPIN (June 2026). I independently design and ship production-grade systems: a three-part Dolibarr ERP fleet-management ecosystem, a PHP/MySQL employee portal, and MarketIntel, a distributed scraping and AI-analytics platform. Also an English and Mathematics tutor, skilled at explaining complex concepts clearly.</p>
                 </Fade>
               </div>
               
@@ -83,13 +83,6 @@ export default function About() {
 
                 <FadeLeft delay={0.4}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
-                    <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">GPA</span>
-                    <span className="text-base font-semibold text-text-primary">Software Engineering (License)</span>
-                  </div>
-                </FadeLeft>
-
-                <FadeLeft delay={0.5}>
-                  <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
                     <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Email</span>
                     <a href="mailto:aliasabdelkader@gmail.com" className="text-base font-semibold text-text-primary hover:text-text-secondary transition-colors underline decoration-text-secondary/30 underline-offset-4">
                       aliasabdelkader@gmail.com
@@ -97,10 +90,31 @@ export default function About() {
                   </div>
                 </FadeLeft>
 
+                <FadeLeft delay={0.5}>
+                  <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
+                    <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Current Studies</span>
+                    <span className="text-base font-semibold text-text-primary">Engineering Cycle in Computer Engineering, Cybersecurity major - IIT Sfax (2026 - Present)</span>
+                  </div>
+                </FadeLeft>
+
                 <FadeLeft delay={0.6}>
                   <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
-                    <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Education</span>
-                    <span className="text-base font-semibold text-text-primary">ESPIN - École Supérieure Polytechnique Internationale Privée</span>
+                    <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Bachelor&apos;s Degree</span>
+                    <span className="text-base font-semibold text-text-primary">Software Engineering - ESPIN (June 2026)</span>
+                  </div>
+                </FadeLeft>
+
+                <FadeLeft delay={0.7}>
+                  <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
+                    <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Spoken Languages</span>
+                    <span className="text-base font-semibold text-text-primary">Arabic (Native), English (Proficient), French (Intermediate)</span>
+                  </div>
+                </FadeLeft>
+
+                <FadeLeft delay={0.8}>
+                  <div className="flex flex-col p-2 -m-2 rounded-xl transition-colors duration-300 hover:bg-thirdary/40">
+                    <span className="text-xs uppercase tracking-widest font-bold text-text-secondary mb-1">Tutoring</span>
+                    <span className="text-base font-semibold text-text-primary">English &amp; Mathematics (Freelance)</span>
                   </div>
                 </FadeLeft>
               </div>

@@ -63,7 +63,7 @@ export default function Hero() {
             </div>
 
             <div className="max-w-xl mt-4">
-              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">Software engineering student with hands-on experience building production-grade systems - from ERP fleet-management ecosystems to AI-driven analytics pipelines. I love turning complex problems into elegant solutions.</p>
+              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">Computer engineering student at IIT Sfax (Cybersecurity major) with a Bachelor&apos;s in Software Engineering from ESPIN, and hands-on experience building production-grade systems - from ERP fleet-management ecosystems to AI-driven analytics pipelines. Also an English and Mathematics tutor.</p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
@@ -140,7 +140,7 @@ const socialMediaList = [
 
 const quickStatsList = [
   {
-    message: "3+ Internships Completed",
+    message: "3 Internships Completed",
     icon: (
       <svg className="w-5 md:w-6 text-text-background" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
         <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
@@ -156,7 +156,7 @@ const quickStatsList = [
     ),
   },
   {
-    message: "Full Stack Developer",
+    message: "Cybersecurity Major at IIT Sfax",
     icon: (
       <svg className="w-5 md:w-6 text-text-background" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
         <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 12V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5M5 12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2M5 12h14m-7 4v3m-4 0h8" />

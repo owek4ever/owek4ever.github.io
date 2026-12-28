@@ -15,8 +15,8 @@ export const metadata: Metadata = {
     default: "Ilyass Chakroun | Portfolio",
     template: "%s | Ilyass Chakroun Portfolio",
   },
-  description: "Personal portfolio of Ilyass Chakroun. Software Engineering student specializing in full-stack development, ERP systems, and AI-driven analytics.",
-  keywords: ["Ilyass Chakroun", "Portfolio", "Software Engineer", "Full Stack Developer", "Web Development", "Dolibarr ERP", "React Native", "Python", "Next.js"],
+  description: "Personal portfolio of Ilyass Chakroun. Computer engineering student at IIT Sfax (Cybersecurity major) with a Bachelor's in Software Engineering from ESPIN, specializing in full-stack development, ERP systems, and AI-driven analytics.",
+  keywords: ["Ilyass Chakroun", "Portfolio", "Software Engineer", "Full Stack Developer", "Cybersecurity", "IIT Sfax", "Web Development", "Dolibarr ERP", "React Native", "Python", "Next.js"],
   authors: [{ name: "Ilyass Chakroun" }],
   creator: "Ilyass Chakroun",
   openGraph: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     title: "Ilyass Chakroun | Portfolio",
-    description: "Personal portfolio of Ilyass Chakroun. Software Engineering student specializing in full-stack development, ERP systems, and AI-driven analytics.",
+    description: "Personal portfolio of Ilyass Chakroun. Computer engineering student at IIT Sfax (Cybersecurity major) with a Bachelor's in Software Engineering from ESPIN, specializing in full-stack development, ERP systems, and AI-driven analytics.",
     siteName: "Ilyass Chakroun Portfolio",
     images: [
       {
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ilyass Chakroun | Portfolio",
-    description: "Personal portfolio of Ilyass Chakroun. Software Engineering student specializing in full-stack development, ERP systems, and AI-driven analytics.",
+    description: "Personal portfolio of Ilyass Chakroun. Computer engineering student at IIT Sfax (Cybersecurity major) with a Bachelor's in Software Engineering from ESPIN, specializing in full-stack development, ERP systems, and AI-driven analytics.",
     images: ["/images/hero.jpg"],
     creator: "@owek4ever",
   },

@@ -67,6 +67,7 @@ const techCategories = [
     technologies: [
       { name: "Dolibarr ERP", svg: "/icons/dolibarr.svg" },
       { name: "React Native", svg: "/icons/react.svg" },
+      { name: "Expo", svg: "" },
       { name: "Django", svg: "/icons/django.svg" },
       { name: "FastAPI", svg: "/icons/fastapi.svg" },
       { name: "Next.js", svg: "/icons/nextjs.svg" },
@@ -75,10 +76,13 @@ const techCategories = [
   },
   {
     title: "Data & APIs",
-    description: "Databases, ORMs, and API design technologies.",
+    description: "Databases, vector storage, and API design technologies.",
     technologies: [
       { name: "MySQL", svg: "/icons/mysql.svg" },
+      { name: "MariaDB", svg: "" },
       { name: "PostgreSQL", svg: "/icons/postgresql.svg" },
+      { name: "TimescaleDB", svg: "" },
+      { name: "pgvector", svg: "" },
       { name: "Redis", svg: "/icons/redis.svg" },
       { name: "RESTful APIs", svg: "/icons/restapi.svg" },
       { name: "OOP", svg: "/icons/oop.svg" },
@@ -93,6 +97,18 @@ const techCategories = [
       { name: "npm", svg: "/icons/npm.svg" },
       { name: "Linux", svg: "/icons/linux.svg" },
       { name: "Playwright", svg: "/icons/playwright.svg" },
+      { name: "SeleniumBase", svg: "" },
+      { name: "Prometheus", svg: "" },
+    ],
+  },
+  {
+    title: "Teaching",
+    description: "One-to-one tutoring in English and Mathematics.",
+    technologies: [
+      { name: "English", svg: "" },
+      { name: "Mathematics", svg: "" },
+      { name: "Lesson Planning", svg: "" },
+      { name: "Tutoring", svg: "" },
     ],
   },
 ]
