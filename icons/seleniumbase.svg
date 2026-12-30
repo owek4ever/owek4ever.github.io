@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#64748B"/>
+  <path d="M33 29 L42 38 L55 19" fill="none" stroke="#14532D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 29 L42 38 L55 19" fill="none" stroke="#4ADE80" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="9" y="52" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="800" fill="#FFFFFF">Se</text>
+</svg>
