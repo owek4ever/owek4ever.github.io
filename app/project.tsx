@@ -236,6 +236,31 @@ export default function Project() {
                       ))}
                     </ul>
                   </div>
+
+                  {activeProject.screenshots && activeProject.screenshots.length > 0 && (
+                    <div className="mt-10 pt-8 border-t border-text-secondary/10">
+                      <span className="text-xs font-bold tracking-widest text-text-secondary uppercase block mb-5">Screenshots</span>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {activeProject.screenshots.map((shot, i) => (
+                          <a
+                            key={i}
+                            href={shot}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group relative aspect-[16/10] overflow-hidden rounded-xl border border-text-secondary/10 bg-thirdary/20 hover:border-text-primary/50 transition-all duration-300"
+                          >
+                            <Image
+                              src={shot}
+                              alt={`${activeProject.title} screenshot ${i + 1}`}
+                              fill
+                              sizes="(max-width: 640px) 100vw, 50vw"
+                              className="object-cover object-left-top transition-transform duration-700 group-hover:scale-105"
+                            />
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                 </div>
 
                 {/* Modal Footer */}
@@ -265,9 +290,48 @@ export default function Project() {
   )
 }
 
-const projectList = [
+interface Project {
+  index: number
+  imagePath: string
+  title: string
+  shortDescription: string
+  createdAt: string
+  features: string[]
+  tech: string[]
+  githubUrl: string
+  liveDemoUrl: string
+  isPrivateRepo: boolean
+  screenshots?: string[]
+}
+
+const projectList: Project[] = [
   {
     index: 0,
+    imagePath: "/images/ordo-overview.webp",
+    title: "ORDO - Gift Shop ERP & Point of Sale",
+    shortDescription: "Full-stack gift shop ERP and point-of-sale suite featuring a responsive React PWA, multi-store inventory, offline selling with sync, a self-hosted Node.js + SQLite server, a Tauri desktop register, and a Kotlin Android app.",
+    createdAt: "2026-12-30",
+    features: [
+      "Point of Sale with Cart, Receipts & Printing",
+      "Multi-Store Inventory & Stock Control",
+      "Offline Selling with Device Sync",
+      "Customers, Suppliers, Quotes & Finances",
+      "Self-Hosted Server with SQLite Storage",
+      "Role-Based Security Rules & Emulator Tests",
+    ],
+    tech: ["React", "TypeScript", "Vite", "Node.js", "SQLite", "Firebase", "Tauri", "Kotlin"],
+    githubUrl: "https://github.com/owek4ever/ordo-erp",
+    liveDemoUrl: "#",
+    isPrivateRepo: false,
+    screenshots: [
+      "/images/ordo-sales.webp",
+      "/images/ordo-stock.webp",
+      "/images/ordo-customers.webp",
+      "/images/ordo-finances.webp",
+    ],
+  },
+  {
+    index: 1,
     imagePath: "/images/flotte.png",
     title: "Flotte - Fleet Management ERP Module",
     shortDescription: "Built a complete fleet management module on Dolibarr ERP with vehicle, driver, customer, vendor management, booking, fuel-log, inspection, and work-order tracking via RESTful APIs.",
@@ -279,7 +343,7 @@ const projectList = [
     isPrivateRepo: true,
   },
   {
-    index: 1,
+    index: 2,
     imagePath: "/images/dolitrack.png",
     title: "DoliTrack - Driver Tracking App",
     shortDescription: "React Native/Expo app with Google Maps integration and Expo Push Notifications for real-time driver location tracking, syncing with Dolibarr backend via REST APIs.",
@@ -291,7 +355,7 @@ const projectList = [
     isPrivateRepo: true,
   },
   {
-    index: 2,
+    index: 3,
     imagePath: "/images/marketintel.png",
     title: "MarketIntel - Competitive Intelligence Platform",
     shortDescription: "Distributed competitive-intelligence platform with a stealth scraping cluster, Redis-backed job queue, n8n pipelines, LLM Council AI analysis, and a multilingual (FR/EN) vector-embedding service for market, SEO, social, and performance scoring.",
