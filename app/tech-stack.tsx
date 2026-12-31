@@ -60,6 +60,8 @@ const techCategories = [
       { name: "C++", svg: "/icons/cpp.svg" },
       { name: "TypeScript", svg: "/icons/typescript.svg" },
       { name: "Kotlin", svg: "/icons/kotlin.svg" },
+      { name: "Rust", svg: "/icons/rust.svg" },
+      { name: "SQL", svg: "" },
     ],
   },
   {
@@ -75,6 +77,9 @@ const techCategories = [
       { name: "React", svg: "/icons/react.svg" },
       { name: "Firebase", svg: "/icons/firebase.svg" },
       { name: "Tauri", svg: "/icons/tauri.svg" },
+      { name: "Jetpack Compose", svg: "/icons/jetpackcompose.svg" },
+      { name: "Android", svg: "/icons/android.svg" },
+      { name: "Cloudflare Workers", svg: "/icons/cloudflare.svg" },
       { name: "n8n", svg: "/icons/n8n.svg" },
     ],
   },

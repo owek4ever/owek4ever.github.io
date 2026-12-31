@@ -225,6 +225,26 @@ export default function Project() {
                     </div>
                   </div>
 
+                  {activeProject.stack && activeProject.stack.length > 0 && (
+                    <div className="mb-10 pb-8 border-b border-text-secondary/10">
+                      <span className="text-xs font-bold tracking-widest text-text-secondary uppercase block mb-5">Tech Stack</span>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {activeProject.stack.map((group, i) => (
+                          <div key={i} className="bg-thirdary/30 border border-text-secondary/10 rounded-xl p-4">
+                            <span className="text-[11px] font-bold tracking-widest text-text-secondary uppercase block mb-3">{group.label}</span>
+                            <div className="flex flex-wrap gap-2">
+                              {group.items.map((item, j) => (
+                                <span key={j} className="text-xs font-bold bg-background text-text-primary px-2.5 py-1.5 rounded-lg border border-text-secondary/15">
+                                  {item}
+                                </span>
+                              ))}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
                   <div>
                     <span className="text-xs font-bold tracking-widest text-text-secondary uppercase block mb-5">Key Features</span>
                     <ul className="space-y-4">
@@ -290,6 +310,11 @@ export default function Project() {
   )
 }
 
+interface StackGroup {
+  label: string
+  items: string[]
+}
+
 interface Project {
   index: number
   imagePath: string
@@ -302,6 +327,7 @@ interface Project {
   liveDemoUrl: string
   isPrivateRepo: boolean
   screenshots?: string[]
+  stack?: StackGroup[]
 }
 
 const projectList: Project[] = [
@@ -309,17 +335,19 @@ const projectList: Project[] = [
     index: 0,
     imagePath: "/images/ordo-overview.webp",
     title: "ORDO - Gift Shop ERP & Point of Sale",
-    shortDescription: "Full-stack gift shop ERP and point-of-sale suite featuring a responsive React PWA, multi-store inventory, offline selling with sync, a self-hosted Node.js + SQLite server, a Tauri desktop register, and a Kotlin Android app.",
+    shortDescription: "Full-stack gift shop ERP and point-of-sale suite with a React/TypeScript PWA, Tauri 2 + Rust desktop register, Kotlin Jetpack Compose Android app, and self-hosted Node.js + SQLite server — backed by Firebase, Cloudflare Workers and role-based security rules.",
     createdAt: "2026-12-30",
     features: [
       "Point of Sale with Cart, Receipts & Printing",
       "Multi-Store Inventory & Stock Control",
-      "Offline Selling with Device Sync",
+      "Offline Selling with Sync & Installable PWA",
+      "Tauri 2 Desktop Register with Rust + SQLite Drafts",
+      "Kotlin Android App with Jetpack Compose & Camera Scanning",
       "Customers, Suppliers, Quotes & Finances",
-      "Self-Hosted Server with SQLite Storage",
-      "Role-Based Security Rules & Emulator Tests",
+      "Self-Hosted Node.js + SQLite Server",
+      "Firestore Security Rules & Emulator Tests",
     ],
-    tech: ["React", "TypeScript", "Vite", "Node.js", "SQLite", "Firebase", "Tauri", "Kotlin"],
+    tech: ["React", "TypeScript", "Vite", "Tauri", "Rust", "Kotlin", "Jetpack Compose", "Android", "Node.js", "SQLite", "Firebase", "Cloudflare Workers"],
     githubUrl: "https://github.com/owek4ever/ordo-erp",
     liveDemoUrl: "#",
     isPrivateRepo: false,
@@ -328,6 +356,14 @@ const projectList: Project[] = [
       "/images/ordo-stock.webp",
       "/images/ordo-customers.webp",
       "/images/ordo-finances.webp",
+    ],
+    stack: [
+      { label: "Languages", items: ["TypeScript", "JavaScript", "Kotlin", "Rust", "SQL", "HTML", "CSS"] },
+      { label: "Web App / PWA", items: ["React 19", "Vite 8", "PWA & Service Worker", "ZXing", "jsPDF", "JsBarcode"] },
+      { label: "Desktop Register", items: ["Tauri 2", "Rust", "rusqlite", "WebView2", "Windows MSVC"] },
+      { label: "Android App", items: ["Kotlin", "Jetpack Compose", "Material 3", "CameraX", "ZXing", "Firebase Messaging"] },
+      { label: "Backend & Data", items: ["Node.js", "SQLite (node:sqlite)", "Firebase Auth", "Cloud Firestore", "Cloudflare Workers", "Firestore Security Rules"] },
+      { label: "Testing & Tooling", items: ["Playwright", "Firebase Emulator Suite", "node --test", "npm", "Git", "Vercel"] },
     ],
   },
   {
